@@ -1,0 +1,1 @@
+setenv bootargs 'console=ttymxc0,115200 root=/dev/nfs rw nfsroot=192.168.1.13:/home/jee/linux/imx6ull/nfs/rootfs ip=192.168.1.12:192.168.1.13:192.168.1.1:255.255.255.0::eth0:off'
